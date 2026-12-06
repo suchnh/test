@@ -1,0 +1,177 @@
+.m {
+    width: 60vw;
+    top: 0;
+    left: 0;
+    position: absolute;
+    object-fit: cover;
+}
+
+.m1 {
+    width: 60vw;
+    top: 50vw;
+    left: 0;
+    position: absolute;
+    object-fit: cover;
+}
+
+.m2 {
+    width: 40vw;
+    left: 60vw;
+    top: 5vw;
+    position: absolute;
+    object-fit: cover;
+}
+
+.m3 {
+    width: 40vw;
+    left: 60vw;
+    top: 55vw;
+    position: absolute;
+    object-fit: cover;
+}
+
+.mk {
+    width: 17vw;
+    top: 2vw;
+    left: 3vw;
+    position: absolute;
+}
+
+.mk:nth-child(2) {
+    width: 20vw;
+    top: 15vw;
+    left: 20vw;
+    position: absolute;
+}
+
+.mk:nth-child(3) {
+    width: 10vw;
+    top: 5vw;
+    left: 45vw;
+    position: absolute;
+}
+
+.mk:nth-child(4) {
+    width: 15vw;
+    top: 10vw;
+    left: 60vw;
+    position: absolute;
+}
+
+.mk:nth-child(5) {
+    width: 18vw;
+    top: 15vw;
+    left: 80vw;
+    position: absolute;
+}
+
+.mkbg {
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    position: absolute;
+    object-fit: cover;
+}
+
+.sk1 {
+    height: 100vw;
+    top: 0;
+    left: 0;
+    position: absolute;
+}
+
+.sk2 {
+    height: 100vw;
+    top: 0;
+    left: 60vw;
+    position: absolute;
+    object-fit: cover;
+}
+
+.sk3 {
+    height: 100vw;
+    top: 0;
+    left: 145vw;
+    position: absolute;
+    object-fit: cover;
+}
+
+.sk6 {
+    height: 100vw;
+    top: 0;
+    left: 200vw;
+    position: absolute;
+    object-fit: cover;
+}
+
+.sk4 {
+    height: 100vw;
+    top: 0;
+    left: 248vw;
+    position: absolute;
+    object-fit: cover;
+}
+
+.sk5 {
+    height: 100vw;
+    top: 0;
+    left: 300vw;
+    position: absolute;
+    object-fit: cover;
+}
+
+.cup {
+    width: 30vw;
+    left: 60vw;
+    top: 10vw;
+    position: absolute;
+}
+
+.jan {
+    width: 30vw;
+    left: 15vw;
+    top: 30vw;
+    position: absolute;
+}
+
+.cp {
+    width: 16vw;
+}
+
+.jn {
+    width: 20vw;
+    top: 5vw;
+    left: 2vw;
+    position: absolute;
+}
+
+.jn:nth-child(2) {
+    width: 20vw;
+    top: 25vw;
+    left: 45vw;
+}
+
+.jn:nth-child(3) {
+    width: 20vw;
+    top: 3vw;
+    left: 30vw;
+}
+
+.jn:nth-child(4) {
+    width: 20vw;
+    top: 15vw;
+    left: 70vw;
+}
+
+.jn:nth-child(5) {
+    width: 20vw;
+    top: 2vw;
+    left: 75vw;
+}
+
+.jn:nth-child(6) {
+    width: 20vw;
+    top: 25vw;
+    left: 15vw;
+}
